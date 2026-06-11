@@ -438,9 +438,9 @@ function LogoBadge({ className = "" }: { className?: string }) {
         <circle cx="50" cy="50" r="43" fill="none" stroke="currentColor" strokeWidth="1" opacity="0.5" strokeDasharray="4 2" />
         <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" strokeWidth="0.5" opacity="0.6" />
         
-        <text x="50" y="44" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">V</text>
+        <text x="50" y="44" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">I</text>
         <line x1="32" y1="52" x2="68" y2="52" stroke="currentColor" strokeWidth="0.5" opacity="0.4" />
-        <text x="50" y="76" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">I</text>
+        <text x="50" y="76" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">V</text>
       </svg>
     </div>
   );
@@ -1029,7 +1029,7 @@ export default function App() {
                     <motion.div
                       animate={{ scale: [1, 1.04, 1] }}
                       transition={{ repeat: Infinity, duration: 3, ease: "easeInOut" }}
-                      className="-mb-6 sm:-mb-2 md:mb-0"
+                      className="mb-2 sm:mb-4 md:mb-6"
                     >
                       <LogoBadge className="w-28 h-28 sm:w-36 sm:h-36 md:w-48 md:h-48 drop-shadow-md" />
                     </motion.div>
