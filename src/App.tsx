@@ -558,7 +558,7 @@ export default function App() {
               className="absolute top-12 md:top-24 left-0 right-0 text-center z-10 pointer-events-none"
             >
               <h1 className="serif text-4xl md:text-6xl text-sage/80 font-light tracking-[0.2em] drop-shadow-xl">
-                Peshala & Asitha
+                Parisha & Asitha
               </h1>
               <p className="mt-3 text-[10px] md:text-xs uppercase tracking-[0.6em] text-sage/60 font-bold">
                 15th July 2026
@@ -844,7 +844,7 @@ export default function App() {
           <div className="flex flex-row items-center justify-center gap-2 sm:gap-4 md:gap-16 mt-4 md:mt-8 relative w-full px-2">
             <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-32 bg-sage/5 blur-3xl rounded-full" />
 
-            <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-sage drop-shadow-lg relative z-10 leading-none">Peshala</motion.h2>
+            <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-sage drop-shadow-lg relative z-10 leading-none">Parisha</motion.h2>
 
             <div className="relative flex items-center justify-center shrink-0">
               <div className="h-px w-6 md:w-24 bg-sage/20 hidden md:block" />
@@ -927,7 +927,7 @@ export default function App() {
                 <div className="absolute top-0 bottom-0 right-0 w-px bg-white/8" />
                 <div className="absolute bottom-5 left-0 right-0 flex flex-col items-center gap-1 pointer-events-none">
                   <div className="w-16 h-px bg-sand/45" />
-                  <p className="serif italic text-sand/55 text-[10px] tracking-[0.4em] uppercase">Official Invite · 2026</p>
+                  <p className="serif italic text-sand/90 text-[10px] tracking-[0.4em] uppercase">Official Invite · 2026</p>
                   <div className="w-16 h-px bg-sand/45" />
                 </div>
               </div>
@@ -1049,13 +1049,13 @@ export default function App() {
                       </p>
                     </div>
 
-                    <p className="serif mb-2.5 sm:mb-0 text-[10px] sm:text-[11px] md:text-[14px] uppercase tracking-[0.2em] text-taupe/80 font-normal leading-relaxed max-w-[200px] md:max-w-xs">
+                    <p className="serif mb-2.5 sm:mb-0 text-[10px] sm:text-[11px] md:text-[14px] uppercase tracking-[0.2em] text-umber/80 font-semibold leading-relaxed max-w-[200px] md:max-w-xs">
                       REQUEST THE PLEASURE OF YOUR COMPANY TO CELEBRATE THE MARRIAGE OF THEIR CHILDREN
                     </p>
 
                     {/* couple names */}
                     <div className="flex flex-col md:flex-row items-center justify-center gap-1 md:gap-4 max-w-full px-2">
-                      <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Peshala</span>
+                      <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Parisha</span>
                       <span className="text-taupe/50 text-sm md:text-xl font-serif">&amp;</span>
                       <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Asitha</span>
                     </div>
@@ -1123,6 +1123,20 @@ export default function App() {
               </div>
             </motion.div>
           )}
+        </div>
+
+        {/* Couple Image Section */}
+        <div className="flex justify-center w-full mb-12 px-2 md:px-0 relative z-10">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1 }}
+            className="w-full max-w-4xl relative rounded-[2rem] overflow-hidden shadow-2xl border border-white/40 ring-1 ring-black/5 h-[300px] sm:h-[400px] md:h-[600px]"
+          >
+            <img src="/couple imgage.jpeg" alt="Parisha and Asitha" className="w-full h-full object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-sage/40 to-transparent pointer-events-none mix-blend-overlay" />
+          </motion.div>
         </div>
 
         {/* Bento Grid Layout - Flipped Cards */}
@@ -1334,7 +1348,7 @@ export default function App() {
                       </div>
                       <div>
                         <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Poruwa Ceremony</p>
-                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">Until 4:00 PM</p>
+                        <p className="serif text-[10px] md:text-xs italic text-zinc-700 font-medium">Until 4:00 PM</p>
                       </div>
                     </div>
                   </div>
