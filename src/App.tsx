@@ -866,7 +866,7 @@ export default function App() {
         </motion.div>
 
         {/* Updated premium envelope section */}
-        <div className="flex justify-center w-full mb-8 mt-12 md:mt-28">
+        <div className="flex justify-center w-full mb-8 mt-32 md:mt-56">
           {!isOpened ? (
             <div className="w-full max-w-3xl relative h-[340px] sm:h-[380px] md:h-[460px]" />
           ) : (
