@@ -186,8 +186,8 @@ function RealisticPetal({ size = 20, className = "" }: { size?: number; classNam
       <svg width="100%" height="100%" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <radialGradient id="petalGrad" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#D4AF37" stopOpacity="0.85" />
-            <stop offset="100%" stopColor="#B89F78" stopOpacity="0.65" />
+            <stop offset="0%" stopColor="#9370DB" stopOpacity="0.85" />
+            <stop offset="100%" stopColor="#6A0DAD" stopOpacity="0.65" />
           </radialGradient>
         </defs>
         <path
@@ -315,7 +315,7 @@ function RSVPForm() {
       <p className="text-[10px] md:text-xs text-zinc-500 uppercase tracking-widest mb-4 md:mb-6 text-center leading-relaxed">
         Please let us know by
         <br />
-        04.07.2026
+        01.07.2026
       </p>
 
       <form onSubmit={submit} className="space-y-4 md:space-y-4 px-1 md:px-2">
@@ -438,9 +438,9 @@ function LogoBadge({ className = "" }: { className?: string }) {
         <circle cx="50" cy="50" r="43" fill="none" stroke="currentColor" strokeWidth="1" opacity="0.5" strokeDasharray="4 2" />
         <circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" strokeWidth="0.5" opacity="0.6" />
         
-        <text x="50" y="44" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">I</text>
+        <text x="50" y="44" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">P</text>
         <line x1="32" y1="52" x2="68" y2="52" stroke="currentColor" strokeWidth="0.5" opacity="0.4" />
-        <text x="50" y="76" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">V</text>
+        <text x="50" y="76" fontFamily="var(--font-serif)" fontSize="28" fill="currentColor" textAnchor="middle" className="font-light" opacity="0.85">A</text>
       </svg>
     </div>
   );
@@ -529,7 +529,7 @@ export default function App() {
     <div
       className="min-h-screen bg-paper text-zinc-800 selection:bg-sage/20 overflow-x-hidden relative"
     >
-      <audio ref={audioRef} src="/song.mp3" loop preload="auto" />
+      <audio ref={audioRef} src="/Westlife_-_Beautifull_in_White_(mp3.pm).mp3" loop preload="auto" />
 
       <motion.div className="fixed top-0 left-0 right-0 h-1 bg-sage origin-left z-[1000]" style={{ scaleX }} />
 
@@ -558,10 +558,10 @@ export default function App() {
               className="absolute top-12 md:top-24 left-0 right-0 text-center z-10 pointer-events-none"
             >
               <h1 className="serif text-4xl md:text-6xl text-sage/80 font-light tracking-[0.2em] drop-shadow-xl">
-                Vimukthi & Ishara
+                Peshala & Asitha
               </h1>
               <p className="mt-3 text-[10px] md:text-xs uppercase tracking-[0.6em] text-sage/60 font-bold">
-                3rd August 2026
+                15th July 2026
               </p>
             </motion.div>
 
@@ -596,7 +596,7 @@ export default function App() {
                   opacity: [0.6, 0.9, 0.6],
                 }}
                 transition={{ duration: 15, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -top-[30%] -left-[20%] w-[140%] h-[140%] rounded-full bg-[radial-gradient(circle,rgba(212,175,55,0.45)_0%,transparent_60%)] blur-3xl"
+                className="absolute -top-[30%] -left-[20%] w-[140%] h-[140%] rounded-full bg-[radial-gradient(circle,rgba(106,13,173,0.45)_0%,transparent_60%)] blur-3xl"
               />
               <motion.div
                 animate={{
@@ -605,7 +605,7 @@ export default function App() {
                   opacity: [0.5, 0.8, 0.5],
                 }}
                 transition={{ duration: 18, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute -bottom-[30%] -right-[20%] w-[140%] h-[140%] rounded-full bg-[radial-gradient(circle,rgba(184,159,120,0.4)_0%,transparent_60%)] blur-3xl"
+                className="absolute -bottom-[30%] -right-[20%] w-[140%] h-[140%] rounded-full bg-[radial-gradient(circle,rgba(147,112,219,0.4)_0%,transparent_60%)] blur-3xl"
               />
 
               {!reduceEffects &&
@@ -635,9 +635,9 @@ export default function App() {
                       <Flower2 className="text-sage/20 w-4 h-4 md:w-6 md:h-6" />
                     ) : (
                       <div
-                        className="rounded-full shadow-[0_0_15px_rgba(212,175,55,0.4)]"
+                        className="rounded-full shadow-[0_0_15px_rgba(106,13,173,0.4)]"
                         style={{
-                          backgroundColor: i % 2 === 0 ? "#D4AF37" : "#C5A059",
+                          backgroundColor: i % 2 === 0 ? "#6A0DAD" : "#9370DB",
                           width: Math.random() * 6 + 2 + "px",
                           height: Math.random() * 6 + 2 + "px",
                           filter: `blur(${Math.random() * 1}px)`,
@@ -844,7 +844,7 @@ export default function App() {
           <div className="flex flex-row items-center justify-center gap-2 sm:gap-4 md:gap-16 mt-4 md:mt-8 relative w-full px-2">
             <div className="absolute inset-x-0 top-1/2 -translate-y-1/2 h-32 bg-sage/5 blur-3xl rounded-full" />
 
-            <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-sage drop-shadow-lg relative z-10 leading-none">Vimukthi</motion.h2>
+            <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-sage drop-shadow-lg relative z-10 leading-none">Peshala</motion.h2>
 
             <div className="relative flex items-center justify-center shrink-0">
               <div className="h-px w-6 md:w-24 bg-sage/20 hidden md:block" />
@@ -859,7 +859,7 @@ export default function App() {
               <div className="h-px w-6 md:w-24 bg-sage/20 hidden md:block" />
             </div>
 
-            <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-sage drop-shadow-lg relative z-10 leading-none">Ishara</motion.h2>
+            <motion.h2 whileHover={{ scale: 1.05 }} className="script text-[13vw] sm:text-6xl md:text-9xl text-sage drop-shadow-lg relative z-10 leading-none">Asitha</motion.h2>
           </div>
 
           <div className="w-24 md:w-32 h-px bg-gradient-to-r from-transparent via-sage/40 to-transparent mx-auto mt-8" />
@@ -994,10 +994,10 @@ export default function App() {
                     ].map(([pos, rot], i) => (
                       <div key={i} className={`absolute ${pos} w-7 h-7`}>
                         <svg viewBox="0 0 28 28" fill="none" className={`w-full h-full ${rot} opacity-40`}>
-                          <path d="M2 2 C2 2, 14 2, 14 14" stroke="rgb(184 159 120)" strokeWidth="0.8" fill="none" />
-                          <path d="M2 2 C8 2, 2 8, 2 14" stroke="rgb(184 159 120)" strokeWidth="0.8" fill="none" />
-                          <circle cx="4" cy="4" r="1.2" fill="rgb(212 175 55)" opacity="0.5" />
-                          <path d="M6 2 C6 2, 6 6, 10 6" stroke="rgb(212 175 55)" strokeWidth="0.6" fill="none" opacity="0.5" />
+                          <path d="M2 2 C2 2, 14 2, 14 14" stroke="rgb(192 192 192)" strokeWidth="0.8" fill="none" />
+                          <path d="M2 2 C8 2, 2 8, 2 14" stroke="rgb(192 192 192)" strokeWidth="0.8" fill="none" />
+                          <circle cx="4" cy="4" r="1.2" fill="rgb(106 13 173)" opacity="0.5" />
+                          <path d="M6 2 C6 2, 6 6, 10 6" stroke="rgb(106 13 173)" strokeWidth="0.6" fill="none" opacity="0.5" />
                         </svg>
                       </div>
                     ))}
@@ -1036,14 +1036,16 @@ export default function App() {
 
                     {/* hosting families */}
                     <div className="space-y-0.5">
-                      <p className="serif text-[9px] sm:text-[10px] md:text-[13px] uppercase tracking-[0.3em] text-umber font-normal leading-relaxed">
-                        MR. &amp; MRS. SILVA
+                      <p className="serif text-[8px] sm:text-[9px] md:text-[11px] uppercase tracking-[0.15em] text-umber font-normal leading-relaxed">
+                        MR. UDUGAMA SOORIYAARACHCHIGE UPALI<br/>
+                        &amp; MRS. POLWATHTHA GAMAGE KAMANI
                       </p>
-                      <p className="text-[7px] sm:text-[8px] md:text-[9px] uppercase tracking-[0.25em] text-taupe font-medium">
+                      <p className="text-[6px] sm:text-[7px] md:text-[8px] uppercase tracking-[0.25em] text-taupe font-medium mt-1 mb-1">
                         TOGETHER WITH
                       </p>
-                      <p className="serif text-[9px] sm:text-[10px] md:text-[13px] uppercase tracking-[0.3em] text-umber font-normal leading-relaxed">
-                        MR. &amp; MRS. FERNANDO
+                      <p className="serif text-[8px] sm:text-[9px] md:text-[11px] uppercase tracking-[0.15em] text-umber font-normal leading-relaxed">
+                        MR. YAGGAHA KIRINDAGE LAL JAYARATHNA<br/>
+                        &amp; MRS. MANAWASAM SRIYANI DAMMIKA
                       </p>
                     </div>
 
@@ -1053,24 +1055,24 @@ export default function App() {
 
                     {/* couple names */}
                     <div className="flex flex-col md:flex-row items-center justify-center gap-1 md:gap-4 max-w-full px-2">
-                      <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Vimukthi</span>
+                      <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Peshala</span>
                       <span className="text-taupe/50 text-sm md:text-xl font-serif">&amp;</span>
-                      <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Ishara</span>
+                      <span className="script text-[26px] sm:text-[32px] md:text-[48px] text-sage drop-shadow-sm leading-[1.1]">Asitha</span>
                     </div>
 
                     {/* date / time / venue */}
                     <div className="flex items-center gap-2 sm:gap-3 text-umber/70 w-full mt-1">
                       <div className="h-px flex-1 bg-sand/45" />
                       <div className="flex flex-col items-center gap-0.5">
-                        <span className="serif text-[22px] sm:text-[28px] md:text-4xl text-umber font-medium leading-none">03</span>
+                        <span className="serif text-[22px] sm:text-[28px] md:text-4xl text-umber font-medium leading-none">15</span>
                         <span className="text-[7px] sm:text-[8px] md:text-[9px] uppercase tracking-[0.3em] text-taupe font-bold">
-                          AUGUST · MONDAY
+                          JULY · WEDNESDAY
                         </span>
                         <span className="text-[7px] sm:text-[8px] md:text-[9px] uppercase tracking-[0.25em] text-taupe font-bold">
-                          10:00 AM · 2026
+                          10:30 AM · 2026
                         </span>
                         <span className="serif mt-1 block max-w-[200px] px-2 text-[10px] sm:text-[11px] md:text-[12px] uppercase tracking-[0.12em] text-umber/75 text-center leading-snug break-words font-medium">
-                          EAGLE HALL, WATERS EDGE
+                          AVENRA BEACH HOTEL HIKKADUWA
                         </span>
                       </div>
                       <div className="h-px flex-1 bg-sand/45" />
@@ -1142,9 +1144,9 @@ export default function App() {
                   </div>
 
                   <div className="flex flex-col items-center">
-                    <p className="text-[8px] md:text-xs uppercase tracking-[0.4em] text-zinc-400 font-black mb-1 md:mb-2">Monday</p>
+                    <p className="text-[8px] md:text-xs uppercase tracking-[0.4em] text-zinc-400 font-black mb-1 md:mb-2">Wednesday</p>
                     <div className="relative inline-block px-6 md:px-8 py-1 md:py-2 border-y border-sage/30">
-                      <p className="serif text-5xl md:text-8xl font-medium text-sage leading-none">03</p>
+                      <p className="serif text-5xl md:text-8xl font-medium text-sage leading-none">15</p>
                       <motion.div
                         animate={{ opacity: [0.4, 1, 0.4] }}
                         transition={{ repeat: Infinity, duration: 2 }}
@@ -1153,7 +1155,7 @@ export default function App() {
                         <Sparkles size={12} className="md:w-4 md:h-4" />
                       </motion.div>
                     </div>
-                    <p className="serif text-sm md:text-2xl font-light tracking-[0.2em] mt-2 md:mt-3">AUGUST</p>
+                    <p className="serif text-sm md:text-2xl font-light tracking-[0.2em] mt-2 md:mt-3">JULY</p>
                   </div>
 
                   <div className="pt-1">
@@ -1228,16 +1230,16 @@ export default function App() {
                       The Location
                     </p>
                     <h3 className="serif text-2xl md:text-5xl text-sage leading-tight drop-shadow-sm font-medium">
-                      Waters Edge
+                      Avenra Beach
                       <br />
-                      Eagle Hall
+                      Hotel
                     </h3>
 
                     <motion.button
                       data-no-flip
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
-                      onClick={() => window.open("https://maps.app.goo.gl/eF4CP1veBEHaR44V6", "_blank")}
+                      onClick={() => window.open("https://maps.app.goo.gl/yLtcehXYGnkNRyhf7", "_blank")}
                       className="mt-3 md:mt-5 px-5 py-2 md:px-7 md:py-3 bg-sage text-white rounded-full text-[9px] md:text-xs font-bold uppercase tracking-widest hover:bg-zinc-800 transition-colors"
                     >
                       View Map
@@ -1246,23 +1248,23 @@ export default function App() {
 
                   <div className="absolute bottom-6 left-6 md:bottom-10 md:left-10 text-sage flex items-center gap-3 bg-white/60 backdrop-blur-md px-4 py-2 rounded-full border border-white/60 shadow-lg">
                     <MapPin className="text-sage animate-bounce" size={16} />
-                    <p className="serif text-[10px] md:text-sm tracking-[0.2em] font-bold uppercase">Waters Edge</p>
+                    <p className="serif text-[10px] md:text-sm tracking-[0.2em] font-bold uppercase">Hikkaduwa</p>
                   </div>
                 </div>
               }
               back={
                 <>
                   <MapPin size={24} className="text-sage mb-4 md:mb-6 opacity-70 md:w-9 md:h-9" />
-                  <h4 className="serif text-2xl md:text-4xl text-sage mb-2 md:mb-4">Waters Edge Eagle Hall</h4>
+                  <h4 className="serif text-2xl md:text-4xl text-sage mb-2 md:mb-4">Avenra Beach Hotel</h4>
                   <p className="text-[10px] md:text-sm text-zinc-500 uppercase tracking-widest leading-loose mb-4 md:mb-6">
-                    Waters Edge
+                    Avenra Beach
                     <br />
-                    Eagle Hall
+                    Hikkaduwa
                   </p>
                   <motion.button
                     whileHover={{ scale: 1.05 }}
                     whileTap={{ scale: 0.95 }}
-                    onClick={() => window.open("https://maps.app.goo.gl/eF4CP1veBEHaR44V6", "_blank")}
+                    onClick={() => window.open("https://maps.app.goo.gl/yLtcehXYGnkNRyhf7", "_blank")}
                     className="px-6 py-2 md:px-8 md:py-3 bg-sage text-white rounded-full text-[10px] md:text-xs font-bold uppercase tracking-widest hover:bg-zinc-800 transition-colors"
                   >
                     View Map
@@ -1316,13 +1318,23 @@ export default function App() {
 
                   <div className="w-full max-w-sm space-y-4 md:space-y-6 text-left">
                     <div className="flex items-start gap-2 md:gap-4">
-                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">10:00 AM</span>
+                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">10:30 AM</span>
                       <div className="w-px h-full bg-sage/30 relative mt-2 -ml-[1px] md:-ml-2 shrink-0">
                         <div className="absolute top-0 -left-[3px] w-2 h-2 rounded-full bg-sage" />
                       </div>
                       <div>
-                        <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Wedding Ceremony</p>
-                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">Until 3:30 PM</p>
+                        <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Event Starts</p>
+                      </div>
+                    </div>
+
+                    <div className="flex items-start gap-2 md:gap-4">
+                      <span className="serif text-sage font-bold text-[10px] md:text-base w-12 md:w-20 text-right shrink-0 pt-1">11:05 AM</span>
+                      <div className="w-px h-full bg-sage/30 relative mt-2 -ml-[1px] md:-ml-2 shrink-0">
+                        <div className="absolute top-0 -left-[3px] w-2 h-2 rounded-full bg-sage" />
+                      </div>
+                      <div>
+                        <p className="text-[10px] md:text-xs font-bold uppercase tracking-wider">Poruwa Ceremony</p>
+                        <p className="serif text-[10px] md:text-xs italic text-zinc-500">Until 4:00 PM</p>
                       </div>
                     </div>
                   </div>

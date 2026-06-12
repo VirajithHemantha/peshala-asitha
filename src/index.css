@@ -2,14 +2,14 @@
 @import "tailwindcss";
 
 /* =============================================
-   BOHO COLOR PALETTE
-   Ivory    #F5EFE0  — background / paper
-   Sand     #C9B99A  — light neutral accent
-   Taupe    #9C8470  — mid-tone text/borders
-   Terra    #C4714A  — primary accent (replaces sage)
-   Rust     #A84C2C  — deep accent / hover
-   Umber    #6B3D28  — dark rich tones
-   Sienna   #8B4513  — warm earthy accent
+   PURPLE & SILVER THEME
+   White    #FFFFFF  — background / paper
+   Silver L #E0E0E0  — light neutral accent
+   Silver   #C0C0C0  — mid-tone text/borders
+   Purple   #6A0DAD  — primary accent (replaces sage)
+   Purple L #9370DB  — deep accent / hover
+   Indigo   #4B0082  — dark rich tones
+   Violet   #8A2BE2  — warm earthy accent
    ============================================= */
 
 @theme {
@@ -18,17 +18,17 @@
   --font-sans: "Inter", sans-serif;
 
   /* Primary accent — drives all `sage` classes */
-  --color-sage: #D4AF37;   /* Terracotta */
+  --color-sage: #6A0DAD;   /* Purple */
 
   /* Background — drives all `paper` classes */
-  --color-paper: #FFFFF0;   /* Ivory */
+  --color-paper: #FFFFFF;   /* White */
 
   /* Extended boho palette */
-  --color-sand: #E6D5B8;
-  --color-taupe: #B89F78;
-  --color-rust: #C5A059;
-  --color-umber: #8A6B32;
-  --color-sienna: #A68340;
+  --color-sand: #E0E0E0;
+  --color-taupe: #C0C0C0;
+  --color-rust: #9370DB;
+  --color-umber: #4B0082;
+  --color-sienna: #8A2BE2;
 }
 
 body {
