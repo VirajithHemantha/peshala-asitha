@@ -210,7 +210,7 @@ type GuestEntry = {
 };
 
 function RSVPForm() {
-  const endpoint = (import.meta as any).env?.VITE_RSVP_ENDPOINT as string | undefined;
+  const endpoint = "https://script.google.com/macros/s/AKfycby-thCyaIAw5NjRPYGMEiwQVKZCBiekzhidKOGZJsFUQxucM6geb-LYn993sAc-xzD9LQ/exec";
 
   const [attendance, setAttendance] = useState<Attendance>("yes");
   const [partyType, setPartyType] = useState<PartyType>("individual");
@@ -276,6 +276,7 @@ function RSVPForm() {
     }
 
     const payload = {
+      type: "rsvp",
       attendance,
       partyType,
       guestCount: isAttending ? effectiveGuestCount : 0,
@@ -425,6 +426,105 @@ function RSVPForm() {
             Admin setup needed: set <span className="font-bold">VITE_RSVP_ENDPOINT</span> to your Google Apps Script URL.
           </p>
         )}
+      </form>
+    </div>
+  );
+}
+
+function WishesForm() {
+  const endpoint = "https://script.google.com/macros/s/AKfycby-thCyaIAw5NjRPYGMEiwQVKZCBiekzhidKOGZJsFUQxucM6geb-LYn993sAc-xzD9LQ/exec";
+
+  const [name, setName] = useState("");
+  const [message, setMessage] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [successMessage, setSuccessMessage] = useState<string | null>(null);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    setSuccessMessage(null);
+    setErrorMessage(null);
+
+    if (!name.trim() || !message.trim()) {
+      setErrorMessage("Please enter your name and message.");
+      return;
+    }
+
+    if (!endpoint) {
+      setErrorMessage("Endpoint not configured.");
+      return;
+    }
+
+    const payload = {
+      type: "wishes",
+      name,
+      message,
+      submittedAt: new Date().toISOString(),
+    };
+
+    setSubmitting(true);
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      setSuccessMessage("Thank you for your wishes!");
+      setName("");
+      setMessage("");
+    } catch {
+      try {
+        const fd = new FormData();
+        fd.append("payload", JSON.stringify(payload));
+        await fetch(endpoint, { method: "POST", mode: "no-cors", body: fd });
+        setSuccessMessage("Thank you for your wishes!");
+        setName("");
+        setMessage("");
+      } catch {
+        setErrorMessage("Could not submit. Please try again.");
+      }
+    } finally {
+      setSubmitting(false);
+    }
+  }
+
+  return (
+    <div data-no-flip className="w-full cursor-auto">
+      <Heart size={24} className="text-sage mb-2 md:mb-4 mx-auto opacity-70 md:w-8 md:h-8" />
+      <h4 className="serif text-2xl md:text-3xl text-sage mb-2 md:mb-3 text-center">Your Wishes</h4>
+      <p className="text-[10px] md:text-xs text-zinc-500 uppercase tracking-widest mb-4 md:mb-6 text-center leading-relaxed">
+        Leave a message for the couple
+      </p>
+
+      <form onSubmit={submit} className="space-y-4 md:space-y-4 px-1 md:px-2">
+        <input
+          data-no-flip
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+          placeholder="Your Name"
+          className="w-full rounded-xl border border-sage/20 bg-white/60 px-3 py-2.5 text-xs text-zinc-700 outline-none"
+        />
+        <textarea
+          data-no-flip
+          value={message}
+          onChange={(e) => setMessage(e.target.value)}
+          placeholder="Your Message"
+          rows={3}
+          className="w-full rounded-xl border border-sage/20 bg-white/60 px-3 py-2.5 text-xs text-zinc-700 outline-none resize-none"
+        />
+
+        {errorMessage && <p className="text-[10px] md:text-xs text-red-700 font-semibold">{errorMessage}</p>}
+        {successMessage && <p className="text-[10px] md:text-xs text-sage font-bold">{successMessage}</p>}
+
+        <button
+          type="submit"
+          data-no-flip
+          disabled={submitting}
+          className="w-full bg-sage text-white py-3 md:py-3 rounded-xl text-[10px] md:text-xs uppercase tracking-widest font-bold disabled:opacity-60"
+        >
+          {submitting ? "Sending..." : "Send Wishes"}
+        </button>
       </form>
     </div>
   );
@@ -1354,6 +1454,33 @@ export default function App() {
                   </div>
                 </div>
               }
+            />
+          </motion.div>
+
+          {/* Wishes Form Card */}
+          <motion.div
+            initial={{ opacity: 0, y: 50 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.7 }}
+            className="w-full h-full col-span-2 lg:col-span-4"
+          >
+            <FlipCard
+              containerClassName="w-full h-[320px] md:h-[350px]"
+              front={
+                <div className="w-full h-full bg-[#FFFFF0] p-6 flex flex-col justify-center items-center text-center relative group overflow-hidden">
+                  <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-sage/10 rounded-full blur-3xl pointer-events-none" />
+                  <div className="relative z-10 space-y-4 md:space-y-6">
+                    <Heart size={48} className="text-sage/60 mx-auto group-hover:scale-110 transition-transform duration-500 animate-pulse" />
+                    <div className="flex flex-col items-center gap-2">
+                      <p className="serif italic text-xl md:text-3xl text-umber">Share your</p>
+                      <h3 className="serif text-3xl md:text-5xl tracking-[0.2em] font-medium text-sage">Wishes</h3>
+                    </div>
+                    <p className="text-[10px] md:text-xs uppercase tracking-[0.4em] text-zinc-400 font-bold mt-2">With the couple</p>
+                  </div>
+                </div>
+              }
+              back={<WishesForm />}
             />
           </motion.div>
         </div>
